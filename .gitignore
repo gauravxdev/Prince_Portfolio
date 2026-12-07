@@ -1,0 +1,5 @@
+reference/
+.vercel/
+.env*
+.DS_Store
+Thumbs.db
